@@ -1,7 +1,12 @@
+
 {
   "name": "ular-tangga",
   "private": true,
-  "scripts": { "deploy": "wrangler deploy" },
-  "dependencies": { "@cloudflare/containers": "^0.3.7" },
-  "devDependencies": { "wrangler": "^4" }
+  "scripts": {
+    "deploy": "uv run pywrangler deploy",
+    "dev": "uv run pywrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
 }

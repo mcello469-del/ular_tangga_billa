@@ -4,3 +4,14 @@ __pycache__/
 .env
 
 node_modules/
+
+# Cloudflare temporary files
+.wrangler/
+
+# Python build and generated files
+python_modules/
+.pytest_cache/
+.mypy_cache/
+
+# Backup files
+*.backup

@@ -1,12 +1,31 @@
+
 {
+  "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "ular-tangga",
-  "main": "src/index.js",
-  "compatibility_date": "2026-12-01",
-  "containers": [
-    { "class_name": "GameContainer", "image": "./Dockerfile", "instance_type": "lite", "max_instances": 1 }
+  "main": "src/worker.py",
+  "compatibility_date": "2026-12-28",
+  "compatibility_flags": [
+    "python_workers"
   ],
-  "durable_objects": {
-    "bindings": [{ "name": "GAME", "class_name": "GameContainer" }]
+  "assets": {
+    "directory": "./frontend/",
+    "binding": "ASSETS",
+    "run_worker_first": true
   },
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["GameContainer"] }]
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "GAME_ROOM",
+        "class_name": "GameRoom"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "GameRoom"
+      ]
+    }
+  ]
 }
