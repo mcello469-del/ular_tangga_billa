@@ -1,0 +1,602 @@
+[
+  {
+    "id": "q1",
+    "prompt": "What do you do with a book?",
+    "options": [
+      "Sleep",
+      "Read",
+      "Swim",
+      "Cook"
+    ],
+    "correct_index": 1,
+    "explanation": "The correct answer is \"Read\"."
+  },
+  {
+    "id": "q2",
+    "prompt": "What activity do you do in a swimming pool?",
+    "options": [
+      "Dance",
+      "Run",
+      "Swim",
+      "Write"
+    ],
+    "correct_index": 2,
+    "explanation": "The correct answer is \"Swim\"."
+  },
+  {
+    "id": "q3",
+    "prompt": "What do you do when you are hungry?",
+    "options": [
+      "Eat",
+      "Sleep",
+      "Sing",
+      "Jump"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Eat\"."
+  },
+  {
+    "id": "q4",
+    "prompt": "Which activity do you do with music?",
+    "options": [
+      "Clean",
+      "Dance",
+      "Cook",
+      "Read"
+    ],
+    "correct_index": 1,
+    "explanation": "The correct answer is \"Dance\"."
+  },
+  {
+    "id": "q5",
+    "prompt": "What do you use to write?",
+    "options": [
+      "Spoon",
+      "Plate",
+      "Pencil",
+      "Ball"
+    ],
+    "correct_index": 2,
+    "explanation": "The correct answer is \"Pencil\"."
+  },
+  {
+    "id": "q6",
+    "prompt": "What do you do with a bicycle?",
+    "options": [
+      "Ride",
+      "Read",
+      "Sleep",
+      "Draw"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Ride\"."
+  },
+  {
+    "id": "q7",
+    "prompt": "What do you do before going to bed?",
+    "options": [
+      "Run",
+      "Swim",
+      "Sleep",
+      "Play"
+    ],
+    "correct_index": 2,
+    "explanation": "The correct answer is \"Sleep\"."
+  },
+  {
+    "id": "q8",
+    "prompt": "Which activity uses a ball and a goal?",
+    "options": [
+      "Reading",
+      "Playing football",
+      "Drawing",
+      "Cooking"
+    ],
+    "correct_index": 1,
+    "explanation": "The correct answer is \"Playing football\"."
+  },
+  {
+    "id": "q9",
+    "prompt": "What do you do when you want to make a picture?",
+    "options": [
+      "Draw",
+      "Eat",
+      "Sleep",
+      "Sing"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Draw\"."
+  },
+  {
+    "id": "q10",
+    "prompt": "What do you do every morning to clean your teeth?",
+    "options": [
+      "Wash your hands",
+      "Brush your teeth",
+      "Comb your hair",
+      "Read a book"
+    ],
+    "correct_index": 1,
+    "explanation": "The correct answer is \"Brush your teeth\"."
+  },
+  {
+    "id": "q11",
+    "prompt": "What activity do you do in the kitchen?",
+    "options": [
+      "Swimming",
+      "Running",
+      "Cooking",
+      "Dancing"
+    ],
+    "correct_index": 2,
+    "explanation": "The correct answer is \"Cooking\"."
+  },
+  {
+    "id": "q12",
+    "prompt": "What do you do when you hear a beautiful song?",
+    "options": [
+      "Sing",
+      "Sleep",
+      "Jump",
+      "Cry"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Sing\"."
+  },
+  {
+    "id": "q13",
+    "prompt": "What do you do when your clothes are dirty?",
+    "options": [
+      "Read",
+      "Wash clothes",
+      "Dance",
+      "Play"
+    ],
+    "correct_index": 1,
+    "explanation": "The correct answer is \"Wash clothes\"."
+  },
+  {
+    "id": "q14",
+    "prompt": "What do students do at school?",
+    "options": [
+      "Study",
+      "Sleep",
+      "Cook",
+      "Swim"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Study\"."
+  },
+  {
+    "id": "q15",
+    "prompt": "Which activity makes your body move up and down?",
+    "options": [
+      "Reading",
+      "Writing",
+      "Jumping",
+      "Sleeping"
+    ],
+    "correct_index": 2,
+    "explanation": "The correct answer is \"Jumping\"."
+  },
+  {
+    "id": "q16",
+    "prompt": "What do you do when you hear a funny joke?",
+    "options": [
+      "Cry",
+      "Laugh",
+      "Sleep",
+      "Cook"
+    ],
+    "correct_index": 1,
+    "explanation": "The correct answer is \"Laugh\"."
+  },
+  {
+    "id": "q17",
+    "prompt": "What do you do to keep your bedroom tidy?",
+    "options": [
+      "Clean the room",
+      "Swim",
+      "Sing",
+      "Eat"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Clean the room\"."
+  },
+  {
+    "id": "q18",
+    "prompt": "What do you do when you walk to school?",
+    "options": [
+      "Fly",
+      "Walk",
+      "Swim",
+      "Sleep"
+    ],
+    "correct_index": 1,
+    "explanation": "The correct answer is \"Walk\"."
+  },
+  {
+    "id": "q19",
+    "prompt": "What do you use a camera for?",
+    "options": [
+      "Cooking",
+      "Taking pictures",
+      "Swimming",
+      "Writing"
+    ],
+    "correct_index": 1,
+    "explanation": "The correct answer is \"Taking pictures\"."
+  },
+  {
+    "id": "q20",
+    "prompt": "What do you do when you want to send a letter?",
+    "options": [
+      "Write",
+      "Jump",
+      "Sleep",
+      "Dance"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Write\"."
+  },
+  {
+    "id": "q21",
+    "prompt": "What do you do to help plants grow?",
+    "options": [
+      "Water the plants",
+      "Wash the plants",
+      "Eat the plants",
+      "Read the plants"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Water the plants\"."
+  },
+  {
+    "id": "q22",
+    "prompt": "What activity do you do with your friends in the playground?",
+    "options": [
+      "Playing",
+      "Sleeping",
+      "Cooking",
+      "Washing"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Playing\"."
+  },
+  {
+    "id": "q23",
+    "prompt": "What do you do when you are thirsty?",
+    "options": [
+      "Drink",
+      "Run",
+      "Read",
+      "Dance"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Drink\"."
+  },
+  {
+    "id": "q24",
+    "prompt": "What do you do after taking a bath?",
+    "options": [
+      "Dry your body",
+      "Swim",
+      "Cook",
+      "Jump"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Dry your body\"."
+  },
+  {
+    "id": "q25",
+    "prompt": "What do you usually do after waking up?",
+    "options": [
+      "Go to bed",
+      "Brush your teeth",
+      "Sleep again",
+      "Close your eyes"
+    ],
+    "correct_index": 1,
+    "explanation": "The correct answer is \"Brush your teeth\"."
+  },
+  {
+    "id": "q26",
+    "prompt": "What do you do with a toothbrush?",
+    "options": [
+      "Brush your teeth",
+      "Comb your hair",
+      "Wash your clothes",
+      "Clean your shoes"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Brush your teeth\"."
+  },
+  {
+    "id": "q27",
+    "prompt": "What activity do you do in the morning to make your body fresh?",
+    "options": [
+      "Sleeping",
+      "Taking a bath",
+      "Eating",
+      "Drawing"
+    ],
+    "correct_index": 1,
+    "explanation": "The correct answer is \"Taking a bath\"."
+  },
+  {
+    "id": "q28",
+    "prompt": "What do you do when you want to know a story from a book?",
+    "options": [
+      "Running",
+      "Cooking",
+      "Reading",
+      "Swimming"
+    ],
+    "correct_index": 2,
+    "explanation": "The correct answer is \"Reading\"."
+  },
+  {
+    "id": "q29",
+    "prompt": "Which activity do you do with a kite?",
+    "options": [
+      "Flying a kite",
+      "Playing football",
+      "Riding a bike",
+      "Washing clothes"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Flying a kite\"."
+  },
+  {
+    "id": "q30",
+    "prompt": "What do you do when you want to talk to your friend?",
+    "options": [
+      "Sleep",
+      "Speak",
+      "Jump",
+      "Draw"
+    ],
+    "correct_index": 1,
+    "explanation": "The correct answer is \"Speak\"."
+  },
+  {
+    "id": "q31",
+    "prompt": "What activity do you do with a ball and a basket?",
+    "options": [
+      "Playing basketball",
+      "Playing badminton",
+      "Swimming",
+      "Cooking"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Playing basketball\"."
+  },
+  {
+    "id": "q32",
+    "prompt": "What do you do when you feel tired?",
+    "options": [
+      "Run",
+      "Rest",
+      "Jump",
+      "Dance"
+    ],
+    "correct_index": 1,
+    "explanation": "The correct answer is \"Rest\"."
+  },
+  {
+    "id": "q33",
+    "prompt": "Which activity do you do with a guitar?",
+    "options": [
+      "Playing music",
+      "Washing dishes",
+      "Riding a bike",
+      "Reading"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Playing music\"."
+  },
+  {
+    "id": "q34",
+    "prompt": "What do you do after eating?",
+    "options": [
+      "Wash your hands",
+      "Brush your teeth",
+      "Fly a kite",
+      "Play football"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Wash your hands\"."
+  },
+  {
+    "id": "q35",
+    "prompt": "What activity do you do when you want to learn new words?",
+    "options": [
+      "Studying",
+      "Sleeping",
+      "Swimming",
+      "Dancing"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Studying\"."
+  },
+  {
+    "id": "q36",
+    "prompt": "What do you do when you see your teacher?",
+    "options": [
+      "Say hello",
+      "Go to sleep",
+      "Start cooking",
+      "Start swimming"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Say hello\"."
+  },
+  {
+    "id": "q37",
+    "prompt": "Which activity do you do with a badminton racket?",
+    "options": [
+      "Playing tennis",
+      "Playing badminton",
+      "Playing football",
+      "Playing basketball"
+    ],
+    "correct_index": 1,
+    "explanation": "The correct answer is \"Playing badminton\"."
+  },
+  {
+    "id": "q38",
+    "prompt": "What do you do when you want to open a door?",
+    "options": [
+      "Push or pull it",
+      "Eat it",
+      "Read it",
+      "Drink it"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Push or pull it\"."
+  },
+  {
+    "id": "q39",
+    "prompt": "What activity do you do in the garden?",
+    "options": [
+      "Planting flowers",
+      "Playing computer games",
+      "Watching television",
+      "Sleeping"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Planting flowers\"."
+  },
+  {
+    "id": "q40",
+    "prompt": "What do you do when you want to know the news on TV?",
+    "options": [
+      "Watching television",
+      "Washing dishes",
+      "Drawing pictures",
+      "Playing football"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Watching television\"."
+  },
+  {
+    "id": "q41",
+    "prompt": "Which activity do you do with a pair of scissors?",
+    "options": [
+      "Cutting paper",
+      "Drinking water",
+      "Reading books",
+      "Playing football"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Cutting paper\"."
+  },
+  {
+    "id": "q42",
+    "prompt": "What do you do when you wake up late?",
+    "options": [
+      "Hurry",
+      "Sleep",
+      "Swim",
+      "Dance"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Hurry\"."
+  },
+  {
+    "id": "q43",
+    "prompt": "Which activity do you do with a broom?",
+    "options": [
+      "Sweeping the floor",
+      "Washing your face",
+      "Writing a letter",
+      "Playing music"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Sweeping the floor\"."
+  },
+  {
+    "id": "q44",
+    "prompt": "What do you do when you want to send a message to your friend?",
+    "options": [
+      "Using a phone",
+      "Riding a bicycle",
+      "Cooking rice",
+      "Cleaning the room"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Using a phone\"."
+  },
+  {
+    "id": "q45",
+    "prompt": "What activity do you do when you want to make a cake?",
+    "options": [
+      "Baking",
+      "Swimming",
+      "Running",
+      "Singing"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Baking\"."
+  },
+  {
+    "id": "q46",
+    "prompt": "What do you do when you feel cold?",
+    "options": [
+      "Wear a jacket",
+      "Take off your shoes",
+      "Go swimming",
+      "Open the refrigerator"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Wear a jacket\"."
+  },
+  {
+    "id": "q47",
+    "prompt": "Which activity do you do with a newspaper?",
+    "options": [
+      "Reading",
+      "Dancing",
+      "Cooking",
+      "Jumping"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Reading\"."
+  },
+  {
+    "id": "q48",
+    "prompt": "What do you do when you want to cross the road?",
+    "options": [
+      "Run quickly",
+      "Look left and right",
+      "Close your eyes",
+      "Play football"
+    ],
+    "correct_index": 1,
+    "explanation": "The correct answer is \"Look left and right\"."
+  },
+  {
+    "id": "q49",
+    "prompt": "What activity do you do with a ball and a net?",
+    "options": [
+      "Playing volleyball",
+      "Playing chess",
+      "Drawing",
+      "Cooking"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Playing volleyball\"."
+  },
+  {
+    "id": "q50",
+    "prompt": "What do you do before going to school?",
+    "options": [
+      "Prepare your school bag",
+      "Go to bed",
+      "Watch the stars",
+      "Take a nap"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct answer is \"Prepare your school bag\"."
+  }
+]

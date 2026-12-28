@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Host Dashboard</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700&display=swap">
+<link rel="stylesheet" href="/static/style.css"></head><body class="host"><main class="wide"><a href="/">← Home</a><h1>Host dashboard</h1>
+<section class="lobby"><p id="host-room"></p><button id="start">Start game</button></section>
+<div class="layout"><section><h2>Game board</h2><div id="host-board" class="board host-board"><div class="board-loading">Preparing the board...</div></div><div id="host-board-legend" class="board-legend"></div></section>
+<div><section><h2>Leaderboard</h2><div id="leaderboard">Waiting for players...</div></section>
+<section><h2>Game history</h2><button id="history-button">View Game History</button><div id="history" style="display:none"><h3>Summary</h3><div id="history-summary"></div><h3>Final player results</h3><div id="history-players"></div></div></section></div></div>
+</main><script src="/static/stair-board.js"></script><script src="/static/host.js"></script><script src="/static/fx.js"></script><script src="/static/characters.js"></script></body></html>

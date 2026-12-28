@@ -1,0 +1,12 @@
+{
+  "name": "ular-tangga",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "containers": [
+    { "class_name": "GameContainer", "image": "./Dockerfile", "instance_type": "lite", "max_instances": 1 }
+  ],
+  "durable_objects": {
+    "bindings": [{ "name": "GAME", "class_name": "GameContainer" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["GameContainer"] }]
+}
